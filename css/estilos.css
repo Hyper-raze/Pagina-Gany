@@ -159,3 +159,42 @@ footer {
     font-size: 0.9rem;
   }
 }
+/* ===== Encabezado: solo el menú, centrado ===== */
+header {
+  justify-content: center;
+}
+
+nav a {
+  margin: 0 0.6rem;
+}
+
+/* ===== Nombre de la marca ===== */
+.marca {
+  font-family: "Playfair Display", Georgia, serif;
+  font-weight: 400;
+  font-size: 3.5rem;
+  letter-spacing: -0.02em;
+  color: #6d4c85;
+  margin-bottom: 1rem;
+}
+
+/* ===== Contacto: botones juntos ===== */
+#contacto .boton {
+  margin-right: 0.8rem;
+}
+
+/* ===== Botón de Instagram ===== */
+.boton-instagram {
+  background: linear-gradient(45deg, #f09433, #dc2743, #bc1888);
+}
+
+.boton-instagram:hover {
+  opacity: 0.9;
+}
+
+/* ===== Celulares: tamaño del nombre ===== */
+@media (max-width: 500px) {
+  .marca {
+    font-size: 2.5rem;
+  }
+}
