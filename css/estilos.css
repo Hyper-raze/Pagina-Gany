@@ -73,40 +73,6 @@ footer {
   text-align: center;
   padding: 1.5rem;
 }
-
-/* ===== Celulares ===== */
-/* ===== Productos: celulares (2 por fila) ===== */
-@media (max-width: 500px) {
-  #productos {
-    padding-left: 1rem;
-    padding-right: 1rem;
-  }
-
-  .tarjetas {
-    grid-template-columns: repeat(2, 1fr);
-    gap: 0.8rem;
-  }
-
-  .tarjeta {
-    padding: 0.8rem;
-  }
-
-  .tarjeta img {
-    height: 130px;
-  }
-
-  .tarjeta h3 {
-    font-size: 1rem;
-  }
-
-  .tarjeta p {
-    font-size: 0.85rem;
-  }
-
-  .tarjeta strong {
-    font-size: 0.9rem;
-  }
-}
 /* ===== Botón ===== */
 .boton {
   display: inline-block;
@@ -161,9 +127,35 @@ footer {
   }
 }
 
-/* ===== Productos: celulares (1 por fila) ===== */
+/* ===== Productos: celulares (2 por fila) ===== */
 @media (max-width: 500px) {
+  #productos {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
   .tarjetas {
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.8rem;
+  }
+
+  .tarjeta {
+    padding: 0.8rem;
+  }
+
+  .tarjeta img {
+    height: 130px;
+  }
+
+  .tarjeta h3 {
+    font-size: 1rem;
+  }
+
+  .tarjeta p {
+    font-size: 0.85rem;
+  }
+
+  .tarjeta strong {
+    font-size: 0.9rem;
   }
 }
