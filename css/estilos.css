@@ -198,3 +198,26 @@ nav a {
     font-size: 2.5rem;
   }
 }
+/* ===== Inicio: logo arriba a la izquierda ===== */
+#inicio {
+  position: relative;
+  max-width: none;
+}
+
+.logo-inicio {
+  position: absolute;
+  top: 1.5rem;
+  left: 2rem;
+  width: 180px;
+  height: auto;
+  border-radius: 12px;
+}
+
+@media (max-width: 600px) {
+  .logo-inicio {
+    position: static;
+    display: block;
+    margin: 0 auto 1rem;
+    width: 140px;
+  }
+}
