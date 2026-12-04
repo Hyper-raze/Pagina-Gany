@@ -1,0 +1,129 @@
+/* ===== Colores (cámbialos aquí cuando quieras) ===== */
+:root {
+  --color-principal: #b72dee;
+  --color-oscuro: #5900ff;
+  --color-claro: #8fbcff;
+  --color-texto: #000000;
+}
+
+/* ===== Base ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  color: var(--color-texto);
+  background-color: var(--color-claro);
+  line-height: 1.6;
+}
+
+/* ===== Encabezado y menú ===== */
+header {
+  background-color: var(--color-oscuro);
+  color: white;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  position: sticky;
+  top: 0;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 1.2rem;
+}
+
+nav a:hover {
+  color: var(--color-principal);
+}
+
+/* ===== Secciones ===== */
+main section {
+  padding: 4rem 2rem;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+main section h2 {
+  color: var(--color-principal);
+  margin-bottom: 1rem;
+}
+
+#inicio {
+  text-align: center;
+  padding-top: 6rem;
+  padding-bottom: 6rem;
+}
+
+/* ===== Pie de página ===== */
+footer {
+  background-color: var(--color-oscuro);
+  color: white;
+  text-align: center;
+  padding: 1.5rem;
+}
+
+/* ===== Celulares ===== */
+@media (max-width: 600px) {
+  header {
+    justify-content: center;
+    text-align: center;
+  }
+
+  nav a {
+    margin: 0 0.6rem;
+  }
+}
+/* ===== Botón ===== */
+.boton {
+  display: inline-block;
+  background-color: var(--color-principal);
+  color: white;
+  text-decoration: none;
+  padding: 0.8rem 1.6rem;
+  border-radius: 8px;
+  margin-top: 1rem;
+  font-weight: bold;
+}
+
+.boton:hover {
+  background-color: var(--color-oscuro);
+}
+
+/* ===== Tarjetas de productos ===== */
+.tarjetas {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+}
+
+.tarjeta {
+  background-color: white;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.tarjeta h3 {
+  color: var(--color-oscuro);
+  margin-bottom: 0.5rem;
+}
+/* ===== Fotos de productos ===== */
+.tarjeta img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+}
