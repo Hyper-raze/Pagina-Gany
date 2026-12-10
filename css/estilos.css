@@ -221,3 +221,12 @@ nav a {
     width: 140px;
   }
 }
+/* ===== Encabezado siempre por encima del contenido ===== */
+header {
+  z-index: 1000;
+}
+
+/* ===== Al pulsar el menú, que el título no quede tapado ===== */
+html {
+  scroll-padding-top: 5rem;
+}
