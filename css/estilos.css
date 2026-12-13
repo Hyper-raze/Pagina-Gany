@@ -539,3 +539,89 @@ html {
     bottom: 0.8rem;
   }
 }
+/* ===== Sección Nosotros ===== */
+#nosotros {
+  text-align: center;
+}
+
+#nosotros h2 {
+  font-family: "Playfair Display", Georgia, serif;
+  font-weight: 400;
+  font-size: 2.4rem;
+  color: #6d4c85;
+}
+
+#nosotros h2::after {
+  content: "";
+  display: block;
+  width: 70px;
+  height: 3px;
+  margin: 0.8rem auto 0;
+  background-color: var(--color-principal);
+  border-radius: 2px;
+}
+
+.nosotros-destacado {
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 1.6rem;
+  line-height: 1.4;
+  color: var(--color-oscuro);
+  max-width: 650px;
+  margin: 1.5rem auto;
+}
+
+.nosotros-intro p {
+  max-width: 700px;
+  margin: 0 auto 1rem;
+  font-size: 1.05rem;
+}
+
+.nosotros-valores {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.2rem;
+  margin: 2.5rem 0 2rem;
+}
+
+.valor {
+  background-color: white;
+  border-radius: 12px;
+  padding: 1.5rem 1rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.valor-icono {
+  display: block;
+  font-size: 2rem;
+  margin-bottom: 0.6rem;
+}
+
+.valor h3 {
+  color: var(--color-oscuro);
+  font-size: 1.05rem;
+  margin-bottom: 0.4rem;
+}
+
+.valor p {
+  font-size: 0.9rem;
+}
+
+@media (max-width: 800px) {
+  .nosotros-valores {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 500px) {
+  #nosotros h2 {
+    font-size: 2rem;
+  }
+
+  .nosotros-destacado {
+    font-size: 1.3rem;
+  }
+
+  .valor {
+    padding: 1.1rem 0.8rem;
+  }
+}
