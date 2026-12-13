@@ -253,7 +253,82 @@
     <footer>
       <p>&copy; 2026 ganybygaby</p>
     </footer>
+    <button
+      type="button"
+      class="carrito-boton"
+      id="carrito-abrir"
+      aria-label="Abrir carrito"
+    >
+      🛒 <span id="carrito-contador">0</span>
+    </button>
 
+    <div class="carrito-fondo" id="carrito-fondo"></div>
+
+    <aside class="carrito" id="carrito" aria-label="Carrito de compras">
+      <div class="carrito-cabecera">
+        <h2>Tu carrito</h2>
+        <button type="button" id="carrito-cerrar" aria-label="Cerrar carrito">
+          ✕
+        </button>
+      </div>
+      <div class="carrito-lista" id="carrito-lista"></div>
+      <div class="carrito-pie">
+        <p class="carrito-total">
+          Total: <strong id="carrito-total">$0</strong>
+        </p>
+        <button type="button" class="boton" id="carrito-pedir">
+          Pedir por WhatsApp
+        </button>
+        <button type="button" class="carrito-vaciar" id="carrito-vaciar">
+          Vaciar carrito
+        </button>
+      </div>
+    </aside>
     <script src="js/main.js"></script>
   </body>
 </html>
+/* ===== Tarjetas: botón de agregar ===== */ .tarjeta { display: flex;
+flex-direction: column; } .tarjeta strong { margin-bottom: 0.8rem; }
+.btn-agregar { margin-top: auto; background-color: var(--color-principal);
+color: white; border: none; border-radius: 8px; padding: 0.7rem 1rem;
+font-weight: bold; cursor: pointer; } .btn-agregar:hover { background-color:
+var(--color-oscuro); } /* ===== Carrito: botón flotante ===== */ .carrito-boton
+{ position: fixed; right: 1.2rem; bottom: 1.2rem; z-index: 1100; display: flex;
+align-items: center; gap: 0.5rem; background-color: var(--color-principal);
+color: white; border: none; border-radius: 999px; padding: 0.9rem 1.2rem;
+font-size: 1.1rem; font-weight: bold; cursor: pointer; box-shadow: 0 4px 12px
+rgba(0, 0, 0, 0.25); } .carrito-boton span { background-color: white; color:
+var(--color-principal); border-radius: 999px; min-width: 1.6rem; padding: 0
+0.4rem; text-align: center; font-size: 0.9rem; } /* ===== Carrito: panel lateral
+===== */ .carrito-fondo { position: fixed; inset: 0; background-color: rgba(0,
+0, 0, 0.45); opacity: 0; pointer-events: none; transition: opacity 0.25s;
+z-index: 1200; } .carrito-fondo.visible { opacity: 1; pointer-events: auto; }
+.carrito { position: fixed; top: 0; right: 0; height: 100%; width: min(400px,
+100%); background-color: white; z-index: 1300; display: flex; flex-direction:
+column; transform: translateX(100%); transition: transform 0.3s; box-shadow:
+-4px 0 16px rgba(0, 0, 0, 0.2); } .carrito.abierto { transform: translateX(0); }
+.carrito-cabecera { display: flex; justify-content: space-between; align-items:
+center; padding: 1rem 1.2rem; border-bottom: 1px solid #eee; } .carrito-cabecera
+h2 { color: var(--color-oscuro); font-size: 1.2rem; } .carrito-cabecera button {
+background: none; border: none; font-size: 1.4rem; cursor: pointer; }
+.carrito-lista { flex: 1; overflow-y: auto; padding: 1rem 1.2rem; }
+.carrito-vacio { text-align: center; color: #666; padding: 2rem 0; }
+.carrito-item { display: flex; justify-content: space-between; gap: 0.8rem;
+padding: 0.8rem 0; border-bottom: 1px solid #eee; } .carrito-item h3 {
+font-size: 0.95rem; color: var(--color-oscuro); } .carrito-item small { color:
+#666; } .carrito-cantidad { display: flex; align-items: center; gap: 0.5rem;
+margin-top: 0.4rem; } .carrito-cantidad button { width: 1.8rem; height: 1.8rem;
+border: 1px solid #ccc; background-color: white; border-radius: 6px; cursor:
+pointer; font-size: 1rem; } .carrito-item-derecha { display: flex;
+flex-direction: column; justify-content: space-between; align-items: flex-end; }
+.carrito-quitar { background: none; border: none; color: #b00020; cursor:
+pointer; font-size: 0.8rem; } .carrito-pie { padding: 1rem 1.2rem; border-top:
+1px solid #eee; } .carrito-total { display: flex; justify-content:
+space-between; font-size: 1.1rem; margin-bottom: 0.6rem; } .carrito-pie .boton {
+width: 100%; margin-top: 0; border: none; font-size: 1rem; cursor: pointer; }
+.carrito-pie .boton:disabled { opacity: 0.5; cursor: not-allowed; }
+.carrito-vaciar { width: 100%; margin-top: 0.6rem; background: none; border:
+none; color: #666; text-decoration: underline; cursor: pointer; } /* =====
+Celulares: botón de agregar más compacto ===== */ @media (max-width: 500px) {
+.btn-agregar { font-size: 0.85rem; padding: 0.6rem 0.4rem; } .carrito-boton {
+right: 0.8rem; bottom: 0.8rem; } }
